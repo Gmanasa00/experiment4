@@ -1,5 +1,5 @@
 import pandas as pd
-import numpy as mp
+import numpy as np
 
 from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
@@ -46,7 +46,7 @@ if not df.columns.is_unique:
 
 # Check whether all columns are numerical
 if not all(pd.api.is_numeric_dtype(dtype)
-           for dtype in df.dtyped):
+           for dtype in df.dtypes):
          raise TypeError("All columns must contain numerical data!")
 # Check for missing values
 if df.isnull().values.any():
@@ -91,7 +91,7 @@ print("Original Number of Features:",df.shape[1])
 print("Reduced Number of Features:",reduced_data.shape[1])
 
 print("\nExplained Variance Ratio:")
-print(pca.explained_variance_ratio_)
+print(pca.explained_variance_ratio_.)
 
 print("\nCumulative Explained Variance:")
 print(np.sum(pca.explained_variance_ratio_))
